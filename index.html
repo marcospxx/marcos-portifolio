@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio – SEU_NOME</title>
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <!-- ========================================================
+       CABEÇALHO / NAVEGAÇÃO PRINCIPAL
+       Menu fixo no topo com links de âncora para cada seção.
+       O botão #menu-toggle aparece somente em telas pequenas.
+  ======================================================== -->
+  <header id="topo">
+    <nav class="navbar">
+      <div class="nav-marca">
+        <!-- Substitua SEU_NOME pelo seu nome ou apelido -->
+        <span>SEU_NOME</span>
+      </div>
+
+      <!-- Botão hamburguer para dispositivos móveis -->
+      <button id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Links de navegação -->
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#sobre"     class="nav-link">Sobre mim</a></li>
+        <li><a href="#formacao"  class="nav-link">Formação</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+        <li><a href="#contato"   class="nav-link">Contato</a></li>
+      </ul>
+
+      <!-- Botão para alternar entre tema claro e escuro -->
+      <button id="btn-tema" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========================================================
+         SEÇÃO 1 – SOBRE MIM
+         Apresentação pessoal, foto e hobbies.
+    ======================================================== -->
+    <section id="sobre" class="secao">
+      <div class="container">
+        <h1 class="secao-titulo">Sobre mim</h1>
+        <div class="sobre-grid">
+
+          <!-- Foto de perfil -->
+          <div class="sobre-foto">
+            <!-- Substitua pelo caminho da sua foto, ex: img/foto.jpg -->
+            <div class="foto-placeholder">📷<br/>Sua foto aqui</div>
+          </div>
+
+          <!-- Texto de apresentação -->
+          <div class="sobre-texto">
+            <h2>Olá, sou <span class="destaque">SEU_NOME</span>!</h2>
+            <p>
+              Estudante de Análise e Desenvolvimento de Sistemas no Centro
+              Universitário Internacional UNINTER, apaixonado por tecnologia
+              e desenvolvimento web.
+              <!-- Edite com sua apresentação pessoal real -->
+            </p>
+            <p>
+              Moro em <strong>SEU_CIDADE – UF</strong> e busco oportunidades
+              para aplicar os conhecimentos adquiridos no curso.
+            </p>
+
+            <!-- Hobbies -->
+            <h3>Hobbies &amp; Interesses</h3>
+            <ul class="lista-hobbies">
+              <!-- Substitua pelos seus hobbies reais -->
+              <li>🎮 Games e tecnologia</li>
+              <li>📚 Leitura e aprendizado contínuo</li>
+              <li>🎵 Música</li>
+              <li>💻 Programação e projetos pessoais</li>
+            </ul>
+
+            <div class="info-rapida">
+              <span>📧 seuemail@email.com</span>
+              <span>📍 SEU_CIDADE – UF</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 2 – FORMAÇÃO
+         Histórico acadêmico, cursos e idiomas.
+    ======================================================== -->
+    <section id="formacao" class="secao secao-alt">
+      <div class="container">
+        <h2 class="secao-titulo">Formação</h2>
+
+        <h3 class="sub-titulo">🎓 Formação Acadêmica</h3>
+        <div class="cards-grid">
+
+          <div class="card">
+            <div class="card-icone">🎓</div>
+            <div class="card-corpo">
+              <h4>Análise e Desenvolvimento de Sistemas</h4>
+              <p class="card-inst">Centro Universitário Internacional UNINTER</p>
+              <p class="card-periodo">2023 – Cursando</p>
+              <p>Graduação tecnológica com foco em desenvolvimento de software,
+                 banco de dados, programação web e mobile.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-icone">🏫</div>
+            <div class="card-corpo">
+              <h4>Ensino Médio Completo</h4>
+              <!-- Substitua pelo nome da escola real -->
+              <p class="card-inst">NOME DA ESCOLA</p>
+              <p class="card-periodo">ANO DE CONCLUSÃO</p>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="sub-titulo">📋 Cursos Complementares</h3>
+        <div class="cards-grid">
+
+          <div class="card">
+            <div class="card-icone">🌐</div>
+            <div class="card-corpo">
+              <h4>Fundamentos da Programação Web</h4>
+              <p class="card-inst">UNINTER</p>
+              <p class="card-periodo">2025</p>
+              <p>HTML5, CSS3, JavaScript, responsividade e publicação web.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-icone">📱</div>
+            <div class="card-corpo">
+              <h4>Desenvolvimento Mobile</h4>
+              <p class="card-inst">UNINTER</p>
+              <p class="card-periodo">2024</p>
+              <p>Desenvolvimento de aplicativos para Android com Android Studio.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <h3 class="sub-titulo">🌍 Idiomas</h3>
+        <div class="idiomas-grid">
+          <div class="idioma-item">
+            <span class="idioma-nome">Português</span>
+            <div class="barra-wrapper">
+              <div class="barra" style="width: 100%"></div>
+            </div>
+            <span class="idioma-nivel">Nativo</span>
+          </div>
+          <!-- Ajuste o percentual e nível real de inglês -->
+          <div class="idioma-item">
+            <span class="idioma-nome">Inglês</span>
+            <div class="barra-wrapper">
+              <div class="barra" style="width: 60%"></div>
+            </div>
+            <span class="idioma-nivel">Intermediário</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 3 – PORTFÓLIO
+         Cards com links para projetos realizados.
+    ======================================================== -->
+    <section id="portfolio" class="secao">
+      <div class="container">
+        <h2 class="secao-titulo">Portfólio</h2>
+        <p class="secao-sub">Projetos desenvolvidos ao longo do curso.</p>
+
+        <div class="projetos-grid">
+
+          <!-- Projeto 1 – este portfólio -->
+          <article class="projeto-card">
+            <div class="projeto-header">🌐</div>
+            <div class="projeto-corpo">
+              <h3>Portfólio Pessoal</h3>
+              <p>Site de portfólio com HTML5, CSS3 puro e JavaScript vanilla,
+                 tema claro/escuro e design responsivo.</p>
+              <div class="projeto-tags">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="projeto-links">
+                <!-- Substitua os links após publicar no GitHub Pages -->
+                <a href="SEU_LINK_GITHUB_PAGES" target="_blank" rel="noopener" class="btn-projeto">🔗 Ver site</a>
+                <a href="SEU_LINK_REPOSITORIO"  target="_blank" rel="noopener" class="btn-projeto btn-sec">💻 Código</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 2 – substitua pelo seu projeto real -->
+          <article class="projeto-card">
+            <div class="projeto-header">📱</div>
+            <div class="projeto-corpo">
+              <h3>NOME DO PROJETO 2</h3>
+              <p>Descrição do projeto. Objetivo, tecnologias utilizadas e resultado.</p>
+              <div class="projeto-tags">
+                <span class="tag">TECNOLOGIA</span>
+              </div>
+              <div class="projeto-links">
+                <a href="#" class="btn-projeto">🔗 Ver projeto</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Projeto 3 – substitua pelo seu projeto real -->
+          <article class="projeto-card">
+            <div class="projeto-header">🗄️</div>
+            <div class="projeto-corpo">
+              <h3>NOME DO PROJETO 3</h3>
+              <p>Descrição do projeto. Objetivo, tecnologias utilizadas e resultado.</p>
+              <div class="projeto-tags">
+                <span class="tag">TECNOLOGIA</span>
+              </div>
+              <div class="projeto-links">
+                <a href="#" class="btn-projeto">🔗 Ver projeto</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================
+         SEÇÃO 4 – CONTATO
+         Formulário validado por JavaScript com modal de confirmação.
+    ======================================================== -->
+    <section id="contato" class="secao secao-alt">
+      <div class="container">
+        <h2 class="secao-titulo">Contato</h2>
+        <p class="secao-sub">Ficou com alguma dúvida? Mande uma mensagem!</p>
+
+        <div class="contato-wrapper">
+
+          <!-- Informações de contato -->
+          <div class="contato-info">
+            <div class="contato-item">
+              <span class="contato-icone">📧</span>
+              <div>
+                <strong>E-mail</strong>
+                <!-- Substitua pelo seu e-mail real -->
+                <p>seuemail@email.com</p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icone">💼</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <p><a href="https://linkedin.com/in/SEU_USUARIO" target="_blank" rel="noopener">linkedin.com/in/SEU_USUARIO</a></p>
+              </div>
+            </div>
+            <div class="contato-item">
+              <span class="contato-icone">🐙</span>
+              <div>
+                <strong>GitHub</strong>
+                <p><a href="https://github.com/SEU_USUARIO" target="_blank" rel="noopener">github.com/SEU_USUARIO</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulário de contato -->
+          <div class="form-wrapper">
+            <!-- id="form-contato" capturado pelo script.js -->
+            <div id="form-contato">
+
+              <div class="campo-grupo">
+                <label for="nome">Nome *</label>
+                <input type="text" id="nome" name="nome"
+                       placeholder="Seu nome completo" />
+                <!-- Span de erro preenchido pelo JS se campo inválido -->
+                <span class="erro" id="erro-nome"></span>
+              </div>
+
+              <div class="campo-grupo">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="email"
+                       placeholder="seu@email.com" />
+                <span class="erro" id="erro-email"></span>
+              </div>
+
+              <div class="campo-grupo">
+                <label for="mensagem">Mensagem *</label>
+                <textarea id="mensagem" name="mensagem" rows="5"
+                          placeholder="Escreva sua mensagem..."></textarea>
+                <span class="erro" id="erro-mensagem"></span>
+              </div>
+
+              <!-- Botão capturado pelo script.js via id="btn-enviar" -->
+              <button type="button" id="btn-enviar" class="btn-enviar">
+                Enviar mensagem
+              </button>
+            </div>
+
+            <!-- Modal exibido após envio bem-sucedido (oculto por padrão) -->
+            <div id="modal-sucesso" class="modal" aria-hidden="true">
+              <div class="modal-caixa">
+                <span class="modal-icone">✅</span>
+                <h3>Mensagem enviada com sucesso!</h3>
+                <p>Obrigado pelo contato. Responderei em breve.</p>
+                <button id="btn-fechar-modal" class="btn-enviar">Fechar</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>© 2025 SEU_NOME · Feito com HTML5, CSS3 e JavaScript</p>
+    <a href="#topo" class="volta-topo">↑ Voltar ao topo</a>
+  </footer>
+
+  <!-- Script carregado no final para não bloquear a renderização -->
+  <script src="script.js"></script>
+
+</body>
+</html>
